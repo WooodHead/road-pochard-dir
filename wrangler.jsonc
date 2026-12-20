@@ -1,0 +1,104 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "road-pochard-dir",
+  "compatibility_date": "2025-11-18",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "main": "src/worker/index.ts",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist/client"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "triggers": {
+    "crons": [
+      "0 9 * * *"
+    ]
+  },
+  "vars": {
+    "SITE_STAGE": "prod",
+    "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+    "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+  },
+  "routes": [
+    {
+      "pattern": "roadpochard.windseed.app/*",
+      "zone_name": "windseed.app"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "road-pochard-dir-db",
+      "database_id": "c5dce547-2af1-4bd7-8d1b-e0afdf87a3ba",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "road-pochard-dir-dev",
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "routes": [
+        {
+          "pattern": "roadpochard-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "road-pochard-dir-db-dev",
+          "database_id": "5ae3ca1a-10b7-4c59-afe1-695f76cbc352",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "road-pochard-dir",
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "routes": [
+        {
+          "pattern": "roadpochard.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+      "database_name": "road-pochard-dir-db",
+          "database_id": "c5dce547-2af1-4bd7-8d1b-e0afdf87a3ba",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

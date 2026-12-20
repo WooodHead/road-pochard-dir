@@ -1,0 +1,117 @@
+{
+  "slug": "product-feedback-roadmap-rfp-checklist",
+  "locale": "en",
+  "title": "Feedback Portal & Roadmap RFP Buyer Checklist",
+  "summary": "Key buyer questions covering private boards, SSO, branding removal, Slack/Linear/Jira sync, changelog emails, CSV exports, and renewal caps.",
+  "updatedAt": "2026-12-20",
+  "readMin": 7,
+  "sections": [
+    {
+      "heading": "1. How to Use This RFP Checklist (and Scope Notice)",
+      "paragraphs": [
+        "This checklist is for informational budgeting and procurement reference only. It is not legal advice, software-licensing counsel, GDPR guidance, or compliance certification. Confirm contract terms, data-processing addenda, and regional hosting obligations with qualified legal and security advisors before signing.",
+        "Feedback tools look interchangeable during a five-minute demo, yet renewal surprises usually come from missing clauses rather than missing upvote buttons. A written Request for Proposal (RFP) checklist forces finalists to answer the same concrete questions across access control, workflow sync, billing cliffs, and exit portability before you migrate real customer posts.",
+        "All published commercial prices referenced below were verified against public vendor pricing pages on December 20, 2026, drawing from the RoadPochard directory of 180 tools (29 commercial platforms with published USD tiers and 17 active self-hosted open-source repositories)."
+      ],
+      "bullets": [
+        "Use this checklist with 2 to 3 finalists after narrowing by billing model (flat-rate, per-seat, voter-tiered, or self-hosted).",
+        "Require written yes/no answers that specify the exact tier required — never accept 'supported' without naming the plan.",
+        "Save vendor replies next to the pricing table so finance and security teams review one clear record."
+      ]
+    },
+    {
+      "heading": "2. Identity, Privacy, SSO, and Branding Controls",
+      "paragraphs": [
+        "Before inviting customers, confirm who can read posts, who can vote, and how accounts stay separated. B2B teams frequently need a mix of public boards for general suggestions and private boards restricted to specific accounts, partners, or internal customer-success teams.",
+        "Single Sign-On (SSO) is one of the sharpest paywall dividers in this market. Ask separately about customer SSO (JWT or OAuth token handoff from your app so users never create a second password) and staff SSO (SAML or OIDC for internal admins). Many tools list SSO on the marketing homepage while gating it behind upper tiers or custom quotes.",
+        "Also verify white-label details early: custom domain support with vendor-managed TLS certificates, removal of 'Powered by' footer badges, anonymous vs. email-verified voting, spam/CAPTCHA controls, and role permissions distinguishing full admins from read-only sales or support teammates."
+      ],
+      "bullets": [
+        "Private boards: confirm whether board-level privacy applies to posts, comments, attachments, and search results alike.",
+        "Custom domain & branding removal: ask whether hiding vendor branding costs extra on entry plans.",
+        "Staff vs. customer roles: verify if view-only internal stakeholders count toward paid admin seat limits.",
+        "Email verification: decide whether you allow guest upvotes or require verified emails to prevent ballot stuffing."
+      ]
+    },
+    {
+      "heading": "3. Intake, Engineering Sync, and Release Communication",
+      "paragraphs": [
+        "A standalone portal quickly turns stale if support reps have to copy requests manually. Confirm native two-way integrations for the intake tools you actually use — commonly Slack, Intercom, Zendesk, Help Scout, or email forwarding — and verify whether linking a ticket to an existing post also attaches the customer's account context.",
+        "Next, test the engineering handoff. Does pushing a feature request to Linear, Jira, or GitHub Issues sync status changes back automatically so customers receive a notification when work ships? Check whether changelog widgets, release-note emails, and in-app announcements are bundled or sold separately.",
+        "Pricing note: bundling differs widely across vendors verified on December 20, 2026. Beamer prices Starter at $49/mo annual ($59/mo monthly), Pro at $99/mo annual ($119/mo monthly), and Scale at $249/mo annual ($299/mo monthly), with feedback and NPS listed as add-ons. Upvoty includes changelog starting on Super ($22.50/mo annual / $25/mo monthly) rather than Power ($13.50/mo annual / $15/mo monthly). Platforms such as Frill, Sleekplan, UserJot, ProductLift, FeatureOS, and Savio bundle core feedback workflows across tiers, though board counts, seats, or modules still differ by tier."
+      ],
+      "table": {
+        "headers": [
+          "RFP Area",
+          "Exact Question to Send Vendors",
+          "Red Flag Answer",
+          "Verified Benchmark Context"
+        ],
+        "rows": [
+          ["Private boards", "Can we restrict specific boards by customer email domain or SSO token, including attachments?", "Only hides the board URL from search engines.", "Check board caps: UserJot Starter caps at 5 boards; FeatureOS Starter caps at 5 portals."],
+          ["SSO / SAML", "Which exact tier includes customer JWT SSO vs. staff SAML SSO, and is there an add-on fee?", "Available on request without naming a tier.", "Confirm before committing to entry flat-rate tiers."],
+          ["Branding removal", "Is removing the 'Powered by' badge and setting a custom domain included in our quoted plan?", "Requires an unquoted Enterprise upgrade.", "Verify per-portal rules if managing multiple products."],
+          ["Multi-product portals", "How many distinct boards or branded portals are included, and what does an extra portal cost?", "One workspace counts all brands together.", "WishKit Premium covers 2 projects ($12.50/mo ann); Enterprise unlimited ($32.50/mo ann)."],
+          ["Support intake sync", "Do Slack, Intercom, or Zendesk integrations log requests on behalf of customers with one click?", "Only Zapier or webhook recipes exist.", "Higher-touch B2B tools like Savio emphasize intake from support teams."],
+          ["Engineering sync", "Does Jira, Linear, or GitHub sync update feedback status automatically when tickets close?", "One-way ticket creation with manual status edits.", "Test two-way sync during the pilot with 5 real tickets."],
+          ["Changelog & emails", "Are release announcements, widgets, and automatic voter status emails included without add-ons?", "Extra per-module fee or strict monthly email cap.", "Beamer sells feedback/NPS as add-ons; Upvoty adds changelog on Super."],
+          ["Anti-spam & moderation", "Can admins require email verification, approve posts before publishing, and merge duplicates?", "No pre-moderation queue or duplicate merge tool.", "Confirm merged posts transfer vote counts accurately."],
+          ["Seat billing rules", "Do support reviewers or read-only execs count as paid seats?", "Every SSO-enabled staff account bills as an admin.", "Frill ($25–$349/mo) and UserJot ($32–$99/mo ann) remove per-seat admin fees."],
+          ["Full data export", "Can we export posts, votes, voter emails, comments, and status history in CSV or API on self-serve?", "Only post titles export, or API is Enterprise-only.", "Run a test export before signing any annual invoice."]
+        ]
+      }
+    },
+    {
+      "heading": "4. Billing Mechanics, Growth Triggers, and Renewal Caps",
+      "paragraphs": [
+        "Most renewal complaints stem from failing to test how a pricing model reacts when your product grows. Compare all three commercial pricing styles in your RFP using both your current workload and a doubled 12-month forecast:",
+        "Voter-tiered pricing charges by active tracked users. Canny offers Free (25 tracked users) and Pro starting at $79/mo annual ($99/mo monthly) for 100+ tracked users, with custom Business quotes at 5,000+. Convas offers Free (25 tracked users), Growth at $15/mo for 100 tracked users plus $15 per extra 100, and Business at $150/mo for unlimited tracked users.",
+        "Per-seat and extra-seat pricing scales with internal staff. Featurebase charges $29/seat/mo annual ($37 mo) on Growth, $59/seat/mo annual ($75 mo) on Professional, and $99/seat/mo annual ($129 mo) on Enterprise. Savio includes 1 paid user at $39/$79/$249/mo annual with extra seats at $23/$39/$49/mo. FeatureOS includes 5/10/15 seats at $50/$100/$208/mo annual (+$15/extra seat). ProductLift includes 2/5/25 seats at $19/$49/$129/mo annual (+$15/extra seat).",
+        "Flat-rate or unlimited-voter models cap volatility from external traffic. Sleekplan offers Starter at $13/mo annual (3 seats) and Business at $38/mo annual (10 seats) with unlimited tracked users. Frill offers $25/$49/$149/$349/mo with unlimited admins and widgets. UserJot charges $32/mo annual (5 boards) and $99/mo annual (Pro) with no per-seat fees. Ask every finalist to state annual renewal price-cap percentages, auto-upgrade overage rules, notice windows for cancellation, and exact invoice taxes or currencies in writing."
+      ],
+      "bullets": [
+        "Define 'tracked user' precisely: does viewing the roadmap count, or only submitting and upvoting?",
+        "Check overage behavior: hard block, automatic tier jump, or pro-rated monthly block fee?",
+        "Request multi-year renewal caps or written notice periods before annual auto-renewal triggers.",
+        "Verify refund, proration, and seat-downgrade policies if team headcount shrinks mid-year."
+      ]
+    },
+    {
+      "heading": "5. Data Ownership, Security Questions, and 100-Point Rubric",
+      "paragraphs": [
+        "Confirm that your company retains full ownership of all submitted posts, comments, vote counts, voter emails, and file attachments. Ask what happens to data after cancellation — specifically how many days of read-only access you receive to complete a final export, and how deletion requests are confirmed.",
+        "For privacy and security reviews, ask vendors for their current sub-processor list, data-hosting region options, encryption practices in transit and at rest, and standard Data Processing Addendum (DPA) template. Treat those documents as inputs for your own legal and privacy advisors rather than taking marketing badges as compliance proof. If strict self-hosted network residency is required, compare commercial answers against open-source options such as Fider (AGPL-3.0, 4,691 stars), ClearFlask (Apache-2.0, 454 stars), or LogChimp (MIT / EE, 1,141 stars).",
+        "Score finalists consistently using the 100-point Procurement Rubric below. The six criteria and weights match the interactive formulas inside the RoadPochard Excel workbook so you can score vendors side by side against estimated annual cost."
+      ],
+      "table": {
+        "headers": [
+          "Evaluation Criterion",
+          "Weight",
+          "Evidence to Request",
+          "1-Point Anchor vs. 5-Point Anchor"
+        ],
+        "rows": [
+          ["Pricing predictability at scale", "25%", "Quote for today plus 2x voters and +3 seats", "1: Uncapped voter/seat cliff or opaque quotes. 5: Predictable tier with written renewal terms."],
+          ["Feedback capture & integrations", "20%", "Live test of Slack/support intake and Linear/Jira sync", "1: Manual copy-paste only. 5: Reliable two-way sync with customer context preserved."],
+          ["Roadmaps & prioritization", "15%", "Demo of private/public roadmaps and custom statuses", "1: Static list with fixed columns. 5: Clean statuses, scoring views, and board-level controls."],
+          ["Changelogs & notifications", "15%", "Sample status-change email and widget embed", "1: Extra add-on or poor digest formatting. 5: Bundled release notes and auto-notification triggers."],
+          ["Privacy, SSO & white-label", "15%", "Tier sheet for SSO, private boards, custom domain, DPA", "1: Locked behind custom enterprise deal. 5: Clear self-serve controls, custom domain, and DPA ready."],
+          ["Data export & portability", "10%", "Actual CSV/API sample file exported during pilot", "1: Partial titles only or locked API. 5: Complete export of posts, votes, comments, and history."]
+        ]
+      }
+    },
+    {
+      "heading": "6. Running a Two-Week Pilot Without Migration Lock-In",
+      "paragraphs": [
+        "Avoid importing your entire historical backlog during vendor trials. Instead, run a focused two-week pilot with 2 to 3 finalists using 20 real customer requests, one support teammate, one product manager, and one engineer. Seed both public and private test boards, connect a staging Slack or Linear/Jira workspace, and send test status-change emails to verify formatting and deliverability.",
+        "Before paying an annual invoice, run one full CSV or API export on each finalist and inspect the file. Confirm that vote totals, customer email addresses, labels, comments, and status timestamps survive intact so future migrations remain low-stress.",
+        "To speed up the scoring step, download RoadPochard's free 10-platform sample Excel workbook or pick up the $12 one-time full 5-sheet workbook, which pairs all 29 verified commercial platforms and 17 active self-hosted options with an editable Calculator tab and this exact 100-point Procurement Rubric."
+      ],
+      "bullets": [
+        "Week 1: import 20 sample posts, test authentication/private boards, and link 5 posts to Linear or Jira.",
+        "Week 2: collect written RFP answers on SSO tiers, add-ons, renewal caps, DPA, and run the CSV export test.",
+        "Decision day: compare total weighted rubric score against both Year 1 cost and projected Year 2 growth cost."
+      ]
+    }
+  ]
+}

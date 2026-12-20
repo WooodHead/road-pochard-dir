@@ -1,0 +1,123 @@
+{
+  "slug": "tracked-users-vs-flat-rate-cliff-math",
+  "locale": "en",
+  "title": "Tracked Users vs Flat-Rate: Pricing Cliff Math",
+  "summary": "See where tracked-voter overages and per-seat add-ons overtake flat-rate feedback boards across Canny, Convas, Featurebase, Frill, Sleekplan, and UserJot.",
+  "updatedAt": "2026-12-20",
+  "readMin": 8,
+  "sections": [
+    {
+      "heading": "1. Why Feedback Board Bills Jump Unexpectedly",
+      "paragraphs": [
+        "Most budget surprises happen when teams confuse casual page visitors with tracked users, or assume an entry tier grows smoothly forever. In feedback board pricing, a tracked voter or tracked user is typically someone who submits a post, leaves a comment, or casts a vote—meaning a single popular release announcement can push your bill into a new bracket overnight.",
+        "Across RoadPochard's 29 commercially priced platforms (20 flat-rate, 7 per-seat, 2 voter-tiered), three recurring cliffs drive sudden jumps: per-100 voter overage blocks, per-seat multiplication across internal teams, and hard portal or seat caps that force a full-tier upgrade. Below we run the exact December 2026 USD math across Canny, Convas, Featurebase, Frill, Sleekplan, and UserJot—plus seat-add-on benchmarks from ProductLift, FeatureOS, and Savio."
+      ],
+      "bullets": [
+        "Tracked-voter cliff: Growth appears cheap at 25–100 voters, then climbs every 100 voters (Convas) or steps into higher unpublished voter brackets (Canny).",
+        "Per-seat cliff: External voters stay unlimited, but adding 3 to 10 teammates multiplies a $29/seat base into a $87–$290/mo annual-billed bill (Featurebase Growth).",
+        "Portal/tier cliff: Adding a second product or an 11th admin can triple your monthly subscription even when voter counts do not move."
+      ]
+    },
+    {
+      "heading": "2. Tracked-Voter Cliff Math: 25 to 5,000 Voters (3 Seats, 1 Board)",
+      "paragraphs": [
+        "Convas gives the clearest published overage formula in our December 2026 catalog: Free covers 25 tracked users with unlimited admins; Growth costs $15/mo for up to 100 tracked users plus $15 per extra block of 100 (rounded up to the next full block); and Business is $150/mo for unlimited tracked users.",
+        "That creates a sharp ceiling worth checking manually. At 1,000 tracked users, Growth equals $15 + (9 × $15) = $150/mo, tying Business. At 1,001 tracked users, metered Growth jumps to $165/mo, so switching to Business ($150/mo unlimited) immediately saves $15/mo—and saves $150/mo ($1,800/yr) at 2,000 voters where metered overages would hit $300/mo. Meanwhile, Canny lists Free (25 tracked users, unlimited posts) and Pro starting at $79/mo annual ($99/mo monthly) for 100+ tracked users, with Business custom at 5,000+. Because intermediate Canny voter brackets are not published in our snapshot, the table shows $79/mo+ strictly as the floor rather than guessing unlisted tiers."
+      ],
+      "table": {
+        "headers": [
+          "Tracked Voters",
+          "Canny (Annual)",
+          "Convas (Growth / Business)",
+          "Frill (Startup)",
+          "Sleekplan (Starter)",
+          "UserJot (Starter)",
+          "Featurebase (3 Seats, Growth)"
+        ],
+        "rows": [
+          ["25", "$0 (Free)", "$0 (Free)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["100", "$79/mo ($948/yr)", "$15/mo ($180/yr)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["101", "$79/mo+ (check bracket)", "$30/mo (Growth)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["250", "$79/mo+ (check bracket)", "$45/mo (Growth)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["500", "$79/mo+ (check bracket)", "$75/mo (Growth)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["501", "$79/mo+ (check bracket)", "$90/mo (Growth)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["1,000", "$79/mo+ (check bracket)", "$150/mo (Growth or Business)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["2,000", "$79/mo+ (check bracket)", "$150/mo (Business cap)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"],
+          ["5,000", "Custom (5,000+ Business)", "$150/mo (Business cap)", "$25/mo", "$13/mo", "$32/mo", "$87/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Seat-Expansion Cliff Math: 1 to 25 Admin Seats (2 Boards, Annual)",
+      "paragraphs": [
+        "Flip the workload around: hold tracked voters at 1,000 and require 2 boards, then scale internal admin seats from 1 to 25 on annual billing. This exposes how quickly per-seat suites and paid extra-seat add-ons overtake unlimited-admin flat plans.",
+        "Look closely at step-versus-add-on crossovers too. On ProductLift, Starter ($19/mo ann, 2 seats, 2 boards) plus $15 per extra seat reaches $49/mo at 4 seats—tying Pro ($49/mo ann, 5 seats)—and beats Pro only below 4 seats. At 10 seats, Pro plus 5 extra seats costs $124/mo ($5 below Business at $129/mo); at 11 seats, Business ($129/mo for 25 seats) becomes cheaper than Pro + 6 extra ($139/mo). On FeatureOS, Growth ($100/mo ann, 10 seats) beats Starter + 4 extra seats ($110/mo) starting at 9 seats, while Growth + 5 extra seats ($175/mo at 15 seats) still undercuts Business ($208/mo) on pure seat count. On Savio, Essential ($39/mo ann, 1 seat) adds $23/extra seat—and its higher tiers charge $39 (Pro) or $49 (Business) per extra seat."
+      ],
+      "table": {
+        "headers": [
+          "Admin Seats",
+          "Frill (Startup)",
+          "UserJot (Free/Starter)",
+          "Sleekplan (Indie/Starter/Biz)",
+          "ProductLift (incl. +$15/seat)",
+          "FeatureOS (incl. +$15/seat)",
+          "Savio (Essential +$23/seat)",
+          "Featurebase (Growth $29/seat)"
+        ],
+        "rows": [
+          ["1", "$25/mo", "$0 (Free)", "$0 (Indie)", "$19/mo (Starter)", "$50/mo (Starter)", "$39/mo", "$0 (Free)"],
+          ["2", "$25/mo", "$0 (Free)", "$13/mo (Starter)", "$19/mo (Starter)", "$50/mo (Starter)", "$62/mo", "$58/mo"],
+          ["3", "$25/mo", "$32/mo (Starter)", "$13/mo (Starter)", "$34/mo (Starter+1)", "$50/mo (Starter)", "$85/mo", "$87/mo"],
+          ["5", "$25/mo", "$32/mo (Starter)", "$38/mo (Business)", "$49/mo (Pro)", "$50/mo (Starter)", "$131/mo", "$145/mo"],
+          ["10", "$25/mo", "$32/mo (Starter)", "$38/mo (Business)", "$124/mo (Pro+5)", "$100/mo (Growth)", "$246/mo", "$290/mo"],
+          ["15", "$25/mo", "$32/mo (Starter)", "Custom (above 10 cap)", "$129/mo (Business)", "$175/mo (Growth+5)", "$361/mo", "$435/mo"],
+          ["25", "$25/mo", "$32/mo (Starter)", "Custom (above 10 cap)", "$129/mo (Business)", "$325/mo (Growth+15)", "$591/mo", "$725/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "4. The Third Cliff: Portal Caps and Multi-Product Jumps",
+      "paragraphs": [
+        "Even teams with modest voter counts and small staff can hit an unexpected jump when they launch a second product or client portal. Check project limits in the fine print before paying for an annual plan."
+      ],
+      "bullets": [
+        "Upvoty: Power ($13.50/mo ann / $15 mo) and Super ($22.50/mo ann / $25 mo) each cap at 1 project. Adding a second project pushes you to Hyper ($44.10/mo ann / $49 mo)—roughly 3.27× the price of Power.",
+        "ProdCamp: Free (2 admins) and Startup ($82.50/mo ann, $990/yr, 5 admins) each cap at 1 product. Moving to 2 products triggers Business ($249.17/mo ann, $2,990/yr, 10 admins, 3 products)—a $2,000/yr jump.",
+        "Supahub: Free allows 1 board and 1 admin, Starter ($15/mo ann) allows 2 boards and 2 admins, and Growth ($40/mo ann) opens 10 boards and 3 admins. A solo founder running 3 boards pays $40/mo rather than $15/mo.",
+        "WishKit: Free covers 1 project (5 requests), Premium ($12.50/mo ann) covers 2 projects, and Enterprise ($32.50/mo ann) unlocks unlimited projects with no seat fees.",
+        "ReleaseNotes.io: Priced strictly per project ($39/project/mo Teams, $79/project/mo Business). Five separate products cost $195/mo on Teams or $395/mo on Business even with unlimited releases and members.",
+        "Higher Featurebase tiers: Switching off Growth ($29/seat ann) to Professional ($59/seat ann) or Enterprise ($99/seat ann) turns a 10-seat workspace into $590/mo or $990/mo annual-billed."
+      ]
+    },
+    {
+      "heading": "5. Monthly vs Annual Discounts (0% to 34%): Don't Lock Too Early",
+      "paragraphs": [
+        "Comparing annual-billed rates against monthly-billed rates reveals discounts ranging from 0% to 34% across our 29 priced commercial platforms. Locking in a steep annual discount looks tempting, yet switching tiers mid-year often locks budget into a plan that no longer fits if you misjudge voter or seat adoption.",
+        "When starting out, pay monthly for the first 60 to 90 days to measure real tracked-voter inflows and see how many teammates actually log in each week. Notice also that published extra-seat add-ons on ProductLift, FeatureOS, and Savio are quoted as monthly add-on rates."
+      ],
+      "bullets": [
+        "34% annual discount: ProductLift (Starter $29 to $19/mo, Pro $79 to $49/mo, Business $199 to $129/mo).",
+        "20% annual discount: Canny ($99 to $79/mo), Featurebase (Growth $37 to $29, Pro $75 to $59, Ent $129 to $99), ProdPad ($55 to $44/seat), and Userback ($49 to $39/mo).",
+        "17% annual discount (~2 months free): Sleekplan, UserJot, Supahub, Feedbear, FeatureOS, ProdCamp, Savio, WishKit, Productlane, Beamer, Gleap, and Markup.io.",
+        "16% annual discount: BugHerd ($50 to $42, $80 to $67, $150 to $125/mo).",
+        "10% annual discount: Upvoty ($15 to $13.50, $25 to $22.50, $49 to $44.10/mo).",
+        "0% published annual discount: Frill, Convas, Rapidr, AnnounceKit, ReleaseNotes.io, Feedback Fish, Jam.dev, Ruttl, Linear, and Aha! Roadmaps."
+      ]
+    },
+    {
+      "heading": "6. Break-Even Rules & Offline Scenario Checklist",
+      "paragraphs": [
+        "Memorizing four crossover points simplifies most feedback-board vendor reviews before you ever book a sales call. Every comparison below assumes annual billing from verified December 2026 published list prices."
+      ],
+      "bullets": [
+        "101 tracked voters: Convas Growth ($30/mo) overtakes Frill Startup ($25/mo). At 201 voters ($45/mo), Convas overtakes UserJot Starter ($32/mo).",
+        "501 tracked voters: Convas Growth ($90/mo) overtakes both Canny Pro's published minimum floor ($79/mo ann) and a 3-seat Featurebase Growth workspace ($87/mo ann).",
+        "1,001 tracked voters: Convas Business ($150/mo unlimited) beats Convas Growth overages ($165/mo). Automated calculators that stay on a metered tier should always be manually capped at Business here.",
+        "2 admin seats: Featurebase Growth ($58/mo ann) immediately exceeds Frill Startup ($25/mo), UserJot Starter ($32/mo ann), Sleekplan Business ($38/mo ann), ProductLift Pro ($49/mo ann), and FeatureOS Starter ($50/mo ann).",
+        "10 admin seats: Sleekplan Business ($38/mo ann, $456/yr) saves $3,024/yr compared with Featurebase Growth ($290/mo ann, $3,480/yr)—a useful check before granting every teammate a paid seat.",
+        "Run your own numbers: Try RoadPochard's free 10-tool sample Excel workbook to test crossover rows live, or upgrade once ($12) for the full 5-sheet live-formula workbook covering all verified USD pricing tiers and open-source licenses.",
+        "Budget note: All figures represent published December 2026 vendor list prices for budgeting reference only, not formal quotes or legal advice. Verify exact voter brackets, seat definitions, taxes, and renewal terms directly on vendor pricing pages."
+      ]
+    }
+  ]
+}

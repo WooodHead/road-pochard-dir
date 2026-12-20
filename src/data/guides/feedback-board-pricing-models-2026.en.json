@@ -1,0 +1,126 @@
+{
+  "slug": "feedback-board-pricing-models-2026",
+  "locale": "en",
+  "title": "Feedback Board & Roadmap Pricing Models (2026)",
+  "summary": "Compare flat-rate unlimited-admin tools, per-seat suites, tracked-voter tiers, and open-source self-hosted portals using verified December 2026 USD data.",
+  "updatedAt": "2026-12-20",
+  "readMin": 8,
+  "sections": [
+    {
+      "heading": "1. How 180 Feedback & Roadmap Tools Charge in December 2026",
+      "paragraphs": [
+        "Software buyers comparing customer feedback boards often look at the headline starting price and miss what actually drives the renewal bill. Across the 180 listings tracked by RoadPochard as of December 2026, tools span six product categories: voice-of-customer (49), feedback boards (35), product roadmaps (32), changelogs (27), bug widgets (19), and open-source self-hosted projects (18).",
+        "By billing model, only 29 commercial products publish self-serve USD pricing tiers in our catalog snapshot: 20 flat-rate tools, 7 per-seat tools, and 2 voter-tiered tools (Canny and Convas). Another 17 entries are active self-hosted open-source repositories with $0 license fees, while the remaining 134 entries—including Productboard—require custom quotes or hide pricing behind sales calls. We do not estimate or invent prices for quote-only or unlisted products such as Productboard or Nolt."
+      ],
+      "bullets": [
+        "Tracked voters or users: people who submit, comment on, or upvote requests. This driver scales fastest for consumer apps and public SaaS portals.",
+        "Admin or member seats: internal teammates who triage posts, update statuses, or reply to users. Per-seat billing grows with company headcount.",
+        "Portals, boards, or projects: separate public hubs for distinct products or client workspaces. Adding a second product can jump you into a higher tier.",
+        "Annual billing discounts: published savings for paying yearly range from 0% on Frill and Rapidr up to 34% on ProductLift."
+      ]
+    },
+    {
+      "heading": "2. Flat-Rate Feedback Boards: Predictable Monthly Floors and Real Caps",
+      "paragraphs": [
+        "Flat-rate pricing removes tracked-voter anxiety, which is why 20 of the 29 priced commercial tools in our directory lead with a fixed tier. Still, flat-rate rarely means unlimited everything. Most vendors substitute seat limits, portal limits, or paid extra-seat add-ons instead of metering end users.",
+        "In practice, flat-rate feedback boards split into two groups: true unlimited-admin flat plans (Frill, UserJot, and WishKit) and capped-seat plans that charge a fixed fee for extra admins (FeatureOS, ProductLift, and Savio). Annual discounts also differ sharply across vendors, so compare monthly and annual columns side by side."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Free Entry",
+          "Annual-Billed Monthly Tiers",
+          "Monthly-Billed Tiers",
+          "Published Caps & Extra Seats",
+          "Annual Discount"
+        ],
+        "rows": [
+          ["Sleekplan", "Indie free (1 admin)", "$13 Starter / $38 Business", "$15 / $45", "Unlimited tracked users; 3 / 10 seats", "17%"],
+          ["WishKit", "1 project, 5 requests", "$12.50 Premium / $32.50 Enterprise", "$15 / $39", "Unlimited users & no seat fees; 2 / unlimited projects", "17%"],
+          ["Upvoty", "14-day trial", "$13.50 Power / $22.50 Super / $44.10 Hyper", "$15 / $25 / $49", "Unlimited tracked users; Power & Super cap at 1 project", "10%"],
+          ["Supahub", "1 board, 1 admin", "$15 Starter / $40 Growth / $125 Scale", "$19 / $49 / $149", "Unlimited voters; 2 seats & 2 boards (Starter), 3 & 10 (Growth)", "17%"],
+          ["Feedbear", "14-day trial", "$15 Lite / $40 Startup / $82 Business / $249 Enterprise", "$19 / $49 / $99 / $299", "Unlimited voters; 1 seat & 1 board (Lite), 3 (Startup), 10 (Business)", "17%"],
+          ["ProductLift", "14-day trial", "$19 Starter / $49 Pro / $129 Business", "$29 / $79 / $199", "2 / 5 / 25 seats included; +$15/extra seat/mo; 2 boards on Starter", "34%"],
+          ["Frill", "14-day trial", "$25 Startup / $49 Business / $149 Growth / $349 Enterprise", "$25 / $49 / $149 / $349", "Unlimited admins & widgets on every paid plan", "0%"],
+          ["UserJot", "2 admins, 2 boards", "$32 Starter / $99 Pro", "$39 / $119", "No per-seat fees; unlimited voters; 5 boards on Starter", "17%"],
+          ["Savio", "14-day trial", "$39 Essential / $79 Pro / $249 Business", "$47 / $95 / $299", "1 paid seat included; +$23 / +$39 / +$49 extra seat; Pro max 5 portals", "17%"],
+          ["Rapidr", "14-day trial", "$49 Startup / $199 Business", "$49 / $199", "5 members on Startup; Enterprise custom", "0%"],
+          ["FeatureOS", "14-day trial", "$50 Starter / $100 Growth / $208 Business", "$60 / $120 / $250", "Unlimited end users; 5 / 10 / 15 seats; +$15/extra seat/mo; 5 / 10 portals", "17%"],
+          ["ProdCamp", "2 admins, 1 product", "$82.50 Startup ($990/yr) / $249.17 Business ($2,990/yr)", "$99 / $299", "5 admins & 1 product (Startup); 10 admins & 3 products (Business)", "17%"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Per-Seat Suites & Tracked-Voter Tiers: Two Ways Bills Multiply",
+      "paragraphs": [
+        "Metered feedback tools multiply your invoice along a different axis. Tracked-voter vendors charge for active external participants, keeping entry costs low when your customer base is small. Per-seat vendors let external voters stay free or uncapped, but multiply your monthly fee every time product, support, or engineering staff need an active seat.",
+        "Between the two voter-tiered platforms in our catalog, Convas publishes explicit block math: $15/mo for 100 tracked users plus $15 per extra 100, capped by a $150/mo unlimited-voter Business tier. Canny publishes Free (25 tracked users, unlimited posts) and Pro starting at $79/mo billed annually ($99/mo monthly) for 100+ tracked users, with Business custom for 5,000+. Because intermediate voter step prices for Canny are not published in our December 2026 dataset, treat $79/mo annual as the minimum floor and confirm your exact bracket directly with Canny."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Billing Model",
+          "Free Entry",
+          "Annual-Billed Monthly",
+          "Monthly-Billed Price",
+          "Key Limit or Scaling Rule"
+        ],
+        "rows": [
+          ["Canny", "Voter-tiered", "25 tracked users", "Pro from $79/mo", "Pro from $99/mo", "100+ tracked users on Pro; Business custom at 5,000+; 20% annual discount"],
+          ["Convas", "Voter-tiered", "25 tracked users, unlimited admins", "$15 Growth / $150 Business", "$15 / $150", "Growth covers 100 voters + $15/extra 100; Business unlimited voters"],
+          ["Featurebase", "Per-seat", "1 seat forever", "$29 Growth / $59 Pro / $99 Ent per seat", "$37 / $75 / $129 per seat", "Includes support & feedback workflows; 20% annual discount"],
+          ["Productlane", "Per-seat", "Free trial", "$29 Starter / $59 / $99 per user", "$35 Starter per user", "Multi-channel Slack/email intake; 17% annual discount"],
+          ["ProdPad", "Per-seat", "Free trial", "$44/seat Essentials", "$55/seat", "Modular product management suite; 20% annual discount"],
+          ["Aha! Roadmaps", "Per-seat", "Free trial", "$20/user entry module", "$25/user", "Entry modules only; verify full Roadmaps/Ideas bundle on vendor site"],
+          ["Linear", "Per-seat", "Unlimited members, 2 teams, 250 issues", "$10 Basic / $16 Business per user", "$10 Basic per user", "Engineering tracker, not a public voting board"],
+          ["Jam.dev", "Per-seat", "Free for everyone", "$14/creator Team", "$14/creator", "Bug screen recorder with logs; charges creators only"],
+          ["Ruttl", "Per-seat", "Basic free plan", "$18/user Pro", "$18/user", "Visual design & bug review across sites, PDFs, and images"]
+        ]
+      }
+    },
+    {
+      "heading": "4. Adjacent Categories: Bug Widgets, Changelogs & Quote-Only Suites",
+      "paragraphs": [
+        "Total spending often doubles when buyers purchase a dedicated feedback board only to realize they also need a visual bug widget or a standalone changelog. Before shortlisting a board, verify whether release announcements, in-app surveys, and annotated screenshots are included or sold as separate add-ons.",
+        "Below are the remaining published USD prices verified in December 2026 across bug widgets and changelog tools, plus the status of quote-only enterprise platforms."
+      ],
+      "bullets": [
+        "Userback (bug widget): Free forever for 2 seats and 2 sites (7-day retention). Team is $39/mo annual ($49/mo monthly, 20% off) for 5 seats and 5 sites.",
+        "BugHerd (bug widget): Standard $42/mo annual ($50/mo monthly, 5 seats), Studio $67/mo annual ($80/mo monthly, 10 seats), and Premium $125/mo annual ($150/mo monthly, 25 seats). Extra seats are $6.60/mo annual ($8/mo monthly).",
+        "Gleap (bug widget & support): Hobby $29/mo annual ($35/mo monthly, 1 seat/1 project), Team $149/mo annual ($179/mo monthly, unlimited seats), and Pro $299/mo annual ($359/mo monthly, unlimited seats).",
+        "Markup.io (visual review): Pro $66/mo annual ($79/mo monthly) and Business $416/mo annual ($499/mo monthly, 17% annual discount). Extra MarkUps cost $40 per 10.",
+        "Feedback Fish (lightweight widget): Free entry widget available; Pro is $19/mo flat with no separate annual discount listed.",
+        "Beamer (changelog): Free tier available. Starter $49/mo annual ($59/mo monthly), Pro $99/mo annual ($119/mo monthly), and Scale $249/mo annual ($299/mo monthly). Feedback and NPS are paid add-ons.",
+        "AnnounceKit (changelog & modules): Feature Requests & Roadmap module is $49/mo, Changelog module is $59/mo, and the All-in-One Bundle starts at $799/mo (100k MAU).",
+        "ReleaseNotes.io (changelog): Free starter template; Teams is $39/project/mo and Business is $79/project/mo with unlimited releases and team members.",
+        "Custom-quote suites: 134 of our 180 catalog records—including Productboard—have no published self-serve USD tiers in this snapshot and require direct vendor quotes."
+      ]
+    },
+    {
+      "heading": "5. Open-Source Self-Hosted Portals: $0 License vs Operating Duty",
+      "paragraphs": [
+        "Teams with strict data residency rules or large voter bases often evaluate self-hosted open-source portals. RoadPochard tracks 17 active self-hosted open-source repositories where the software license costs $0. Three of the best-known dedicated feedback portals verified on GitHub on December 20, 2026 are Fider, ClearFlask, and LogChimp.",
+        "Keep license terms distinct from operating costs. Hosting, backups, transactional email delivery, custom domain TLS, SSO setup, and upgrade maintenance remain your team's responsibility even when the license is free. Confirm any copyleft obligations with qualified legal counsel before modifying and distributing an AGPL-3.0 application."
+      ],
+      "bullets": [
+        "Fider: AGPL-3.0 license, 4,691 GitHub stars, last push verified December 18, 2026. Widely used classic feedback voting portal.",
+        "ClearFlask: Apache-2.0 license, 454 GitHub stars, last push verified December 15, 2026. Permissive license covering feedback, roadmap, and update workflows.",
+        "LogChimp: MIT / EE dual model, 1,141 GitHub stars, last push verified December 19, 2026. Core software is MIT-licensed with separate enterprise add-ons."
+      ]
+    },
+    {
+      "heading": "6. Choosing the Right Billing Model for Your Stage",
+      "paragraphs": [
+        "Match the vendor's billing axis to the dimension that grows slowest inside your company. If you have a tiny internal team serving thousands of active users, flat-rate or unlimited-voter plans protect your budget. If you have a growing cross-functional company but only a few dozen enterprise accounts voting, per-seat tools can still feel reasonable only if seats stay restricted to triage owners.",
+        "To stress-test your own voter count, seat count, and portal count offline, start with RoadPochard's free 10-tool sample Excel workbook; teams evaluating all verified commercial tiers and open-source licenses can unlock the full 5-sheet live-formula workbook for a $12 one-time payment."
+      ],
+      "bullets": [
+        "Solo founder or early app (1–2 admins, up to 25 voters): Free tiers on UserJot (2 admins, 2 boards), Supahub (1 admin, 1 board), Sleekplan (1 admin), Canny (25 tracked users), or Convas (25 tracked users) validate demand before you pay.",
+        "Growing SaaS (3–5 admins, 500–2,000+ voters): Unlimited-voter flat-rate boards like Sleekplan Business ($38/mo ann), Frill Startup ($25/mo), UserJot Starter ($32/mo ann), or ProductLift Pro ($49/mo ann) avoid voter overages.",
+        "Multi-product company (5+ boards or portals): Watch project caps closely; compare UserJot Starter (5 boards), FeatureOS Starter (5 portals), Supahub Growth (10 boards), and WishKit Enterprise (unlimited projects).",
+        "Engineering-led team already on Linear: Evaluate whether Linear ($10 Basic / $16 Business per user ann) covers internal roadmap planning before adding a separate paid portal.",
+        "Budget note: All prices in this guide reflect published vendor list prices as of December 2026 and are for budgeting reference only—not formal quotes, tax guidance, or legal advice. Always verify current tiers, limits, and renewal clauses on each vendor's official pricing page."
+      ]
+    }
+  ]
+}

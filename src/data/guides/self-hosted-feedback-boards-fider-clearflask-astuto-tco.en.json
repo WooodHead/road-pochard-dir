@@ -1,0 +1,125 @@
+{
+  "slug": "self-hosted-feedback-boards-fider-clearflask-astuto-tco",
+  "locale": "en",
+  "title": "Self-Hosted Feedback Boards TCO: Fider, ClearFlask & LogChimp",
+  "summary": "Review AGPL-3.0, Apache-2.0, MIT, and hybrid community licenses alongside ongoing hosting, email delivery, backup, and upgrade duties.",
+  "updatedAt": "2026-12-20",
+  "readMin": 7,
+  "sections": [
+    {
+      "heading": "1. Scope, Disclaimer, and Why Astuto Is Excluded",
+      "paragraphs": [
+        "This guide is for informational budgeting and procurement reference only. It is not legal advice, software-licensing counsel, GDPR guidance, or compliance certification. Always have qualified legal and security advisors review any open-source license terms and data-handling setup before production use.",
+        "Every active self-hosted tool listed in this guide carries a $0 software license fee, which makes self-hosting look free on first glance. In practice, total cost of ownership (TCO) shifts from vendor subscription bills to cloud hosting, outbound email setup, backups, TLS certificates, upgrades, security patching, and internal engineering time. Because infrastructure vendors, regions, and staff rates vary widely, this guide evaluates operational duties qualitatively instead of inventing sample VPS or hourly labor prices.",
+        "Why is Astuto missing from our active comparison table? During our live December 20, 2026 verification check, the Astuto repository (github.com/astuto/astuto) was archived on GitHub. Archived projects stop receiving routine security patches and dependency updates, so we omit Astuto from our active 17-item self-hosted set rather than treating it as an actively maintained option."
+      ],
+      "bullets": [
+        "Active directory baseline: 17 verified self-hosted open-source repositories pushed between December 14 and December 20, 2026.",
+        "Dedicated feedback and survey portals: Fider, ClearFlask, LogChimp, and Formbricks.",
+        "Adjacent self-hosted tools teams often repurpose: 9 project/issue/Kanban tools plus 4 community, forum, code-hosting, or app-builder platforms."
+      ]
+    },
+    {
+      "heading": "2. Dedicated Feedback Portals vs. the Full 17-Item OSS Set",
+      "paragraphs": [
+        "Only four active repositories in the RoadPochard directory were built specifically for customer feedback boards, voting, roadmaps, or in-app surveys. Fider (4,691 GitHub stars, AGPL-3.0) is the classic public idea-voting portal: clean, focused, and straightforward for external users to submit posts, upvote, and follow status updates.",
+        "ClearFlask (454 stars, Apache-2.0) pairs a feedback portal with roadmap and changelog concepts under a permissive license. LogChimp (1,141 stars, MIT / EE) uses a dual setup where the core code is MIT-licensed while commercial enterprise features sit under a separate enterprise license. Formbricks (13,422 stars, AGPL-3.0 / EE) focuses on experience management and targeted surveys rather than classic upvote boards alone.",
+        "The remaining 13 repositories are adjacent open-source platforms that some teams adapt for feature intake when they already maintain them in-house. All counts and licenses below match our live GitHub check on December 20, 2026. Note that Taiga's figure reflects its frontend repository (taigaio/taiga-front)."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Primary Fit",
+          "License",
+          "GitHub Stars",
+          "Last Verified Push",
+          "Procurement Note"
+        ],
+        "rows": [
+          ["Fider", "Dedicated feedback board", "AGPL-3.0", "4,691", "2026-12-18", "Strongest purpose-built public voting portal; review AGPL terms if modifying."],
+          ["ClearFlask", "Dedicated feedback & roadmap", "Apache-2.0", "454", "2026-12-15", "Permissive license; smaller contributor community means checking upgrade pace."],
+          ["LogChimp", "Dedicated feedback & roadmap", "MIT / EE", "1,141", "2026-12-19", "Confirm which admin, SSO, or branding features require the EE tier."],
+          ["Formbricks", "Surveys & experience management", "AGPL-3.0 / EE", "13,422", "2026-12-20", "Strong for in-app prompts; verify which governance features sit in EE."],
+          ["Plane", "Project & issue workspace", "AGPL-3.0", "64,459", "2026-12-19", "High activity; built primarily for internal teams, not public voting."],
+          ["Wekan", "Kanban boards", "MIT", "21,196", "2026-12-20", "Permissive license; lacks native customer vote deduplication."],
+          ["OpenProject", "Classic & agile PM", "GPL-3.0", "18,481", "2026-12-20", "Heavyweight PM suite; best when PMs already operate it internally."],
+          ["Planka", "Kanban boards", "PLANKA Community License", "12,754", "2026-12-19", "Custom community license; have counsel inspect hosting and resale clauses."],
+          ["Leantime", "Project & strategy planning", "AGPL-3.0", "12,245", "2026-12-20", "Broad planning features; check external guest portal permissions."],
+          ["Kanboard", "Lightweight Kanban", "MIT", "10,024", "2026-12-19", "Minimal footprint; limited customer-facing polish and changelog tools."],
+          ["Vikunja", "Task & Gantt tracking", "AGPL-3.0", "6,408", "2026-12-20", "Clean task lists; not a drop-in public feedback hub."],
+          ["Redmine", "Issue tracking", "GPL-2.0", "6,118", "2026-12-19", "Mature plugin ecosystem, but public voting requires extra plugins."],
+          ["Taiga", "Agile project tracker", "AGPL-3.0", "387", "2026-12-14", "Star count covers taigaio/taiga-front repo; check multi-repo ops burden."],
+          ["Gitea", "Git hosting & issue tracker", "MIT", "59,721", "2026-12-20", "Works well for developer-heavy products using public issue trackers."],
+          ["Discourse", "Community forum", "GPL-2.0", "48,213", "2026-12-20", "Great for long-form discussions; heavier to administer than a small board."],
+          ["Flarum", "Lightweight forum", "MIT", "16,454", "2026-12-18", "Fast discussion forum; voting and status tags rely on extensions."],
+          ["Appsmith", "Internal app builder", "Apache-2.0", "41,390", "2026-12-20", "Custom CRUD portal option only if you want to build and maintain UI logic."]
+        ]
+      }
+    },
+    {
+      "heading": "3. Using Adjacent Tools Without Confusing Customers",
+      "paragraphs": [
+        "Teams already running Discourse (48,213 stars, GPL-2.0), Flarum (16,454 stars, MIT), or Gitea (59,721 stars, MIT) often wonder whether to skip a separate feedback board entirely. For developer tools and open-source communities, public issue threads or forum tags can work well because users expect threaded technical debate.",
+        "For non-technical SaaS buyers, exposing internal trackers like Plane, OpenProject, Redmine, Vikunja, Kanboard, Wekan, Planka, Leantime, or Taiga usually creates friction. Internal statuses, sprint fields, and engineering comments confuse customers, and opening write access invites duplicate requests or spam.",
+        "Appsmith (41,390 stars, Apache-2.0) sits in a different category: it lets teams build a custom feedback intake screen on top of their own database. That flexibility works when you have unusual internal approval rules, yet every UI change, notification email, and auth check becomes your team's ongoing maintenance job."
+      ],
+      "bullets": [
+        "Use a forum (Discourse or Flarum) when detailed user-to-user debate matters more than crisp vote counts.",
+        "Use Gitea when your audience is engineers who already file reproducible bug tickets and pull requests.",
+        "Keep internal Kanban/PM trackers private and link curated requests from a dedicated feedback board instead."
+      ]
+    },
+    {
+      "heading": "4. License Families in Plain Procurement Terms",
+      "paragraphs": [
+        "License differences rarely block a straightforward internal test, but they matter once you customize code, embed the app inside a commercial product, or offer white-labeled access to external customers. Treat the summary below as a briefing checklist for legal counsel, not as a formal legal opinion.",
+        "Permissive licenses such as MIT (LogChimp core, Wekan, Kanboard, Flarum, Gitea) and Apache-2.0 (ClearFlask, Appsmith) generally impose fewer source-disclosure obligations when you modify or integrate code, while still requiring license and notice attribution. Strong copyleft licenses such as GPL-2.0 (Discourse, Redmine) and GPL-3.0 (OpenProject) require sharing source code when distributing modified versions.",
+        "Network copyleft under AGPL-3.0 (Fider, Formbricks core, Plane, Leantime, Vikunja, Taiga) goes further: interacting with modified code over a network can trigger source-disclosure duties for those modifications. Hybrid open-core licenses (LogChimp MIT / EE, Formbricks AGPL-3.0 / EE) separate free core code from paid enterprise features such as SAML SSO, granular roles, or branding controls. Finally, custom licenses such as the PLANKA Community License warrant a careful clause-by-clause review because terms may differ from standard OSI-approved licenses."
+      ],
+      "bullets": [
+        "Running unmodified software internally vs. modifying source code: ask counsel whether your specific changes trigger source-sharing rules.",
+        "Reselling or bundling: confirm whether embedding the board inside a multi-tenant SaaS product is permitted without a commercial license.",
+        "Enterprise feature gates: verify before rollout whether SSO, audit logs, custom branding, or private workspaces require a paid EE key.",
+        "Contributor license changes: review whether a project has previously relicensed features from open-source to commercial tiers."
+      ]
+    },
+    {
+      "heading": "5. Qualitative TCO: What $0 Software Leaves on Your Desk",
+      "paragraphs": [
+        "When budgeting self-hosted feedback software, compare operational ownership rather than sticker price. Even a tiny board requires reliable compute and database storage, a custom domain with automated TLS renewal, outbound email authentication (SPF, DKIM, and DMARC) so voter notifications avoid spam folders, and automated off-site backups covering both database tables and uploaded screenshots.",
+        "Ongoing maintenance rarely stops after initial deployment. Teams still own container and schema upgrades, runtime vulnerability patching, uptime alerting, spam and bot moderation, user SSO or magic-link troubleshooting, and documentation so the board does not stall when the original installer leaves the company.",
+        "To ground that trade-off against real managed SaaS alternatives verified on December 20, 2026: Sleekplan starts at $13/mo annual ($15/mo monthly) for 3 seats with unlimited tracked users, WishKit offers Premium at $12.50/mo annual ($15/mo monthly) for 2 projects, Upvoty starts at $13.50/mo annual ($15/mo monthly), ProductLift starts at $19/mo annual ($29/mo monthly), Frill starts at $25/mo with unlimited admins, and UserJot starts at $32/mo annual ($39/mo monthly) with no per-seat fees. Teams outgrowing small caps also compare Canny Pro at $79+/mo annual for 100+ tracked users."
+      ],
+      "table": {
+        "headers": [
+          "Operational Duty",
+          "Self-Hosted OSS Owner",
+          "Managed SaaS Coverage",
+          "Budgeting Question to Ask"
+        ],
+        "rows": [
+          ["Compute, DB & storage", "Your team provisions, sizes, and monitors servers", "Included in subscription tier", "Do we already run spare clusters, or would this be a brand-new server to manage?"],
+          ["Custom domain & TLS", "Reverse proxy config and certificate renewal", "Usually automated inside dashboard", "Who gets paged if a certificate or proxy fails overnight?"],
+          ["Transactional email & DNS", "Your SMTP relay plus SPF, DKIM, DMARC tuning", "Vendor handles sending infrastructure", "Can our email team maintain high deliverability for status-change digests?"],
+          ["Backups & restore drills", "Automated DB and attachment snapshots plus tests", "Vendor runs managed backups", "When was the last time we actually tested restoring a backup to staging?"],
+          ["Upgrades & security patches", "Manual image bumps, migrations, CVE tracking", "Rolled out continuously by vendor", "How fast can we patch an internet-facing web app after a critical advisory?"],
+          ["Spam, auth & SSO", "Configure OAuth/SSO, captcha, and moderation", "Built-in tiers (check SSO paywalls)", "Is the feature we need free in OSS core or locked in an EE plan?"],
+          ["Staff continuity", "Internal runbook needed for handover", "Shared vendor admin UI and support", "If one engineer leaves, can a product manager keep the board running?"]
+        ]
+      }
+    },
+    {
+      "heading": "6. Buy vs. Self-Host Decision Checklist (and Workbook)",
+      "paragraphs": [
+        "Self-hosting makes the most sense when you already operate shared Kubernetes, Docker, or VM platforms with automated backups and monitoring, when internal policy strictly requires keeping feedback records inside your own network boundary, or when you expect very high admin seat counts and high voter counts that push commercial per-seat or voter-tiered tools toward steep annual quotes.",
+        "Managed SaaS usually wins on total cost when a small product team would otherwise spin up fresh servers solely for a feedback board. Comparing low flat-rate plans (Sleekplan $13–$38/mo annual, WishKit $12.50–$32.50/mo annual, Upvoty $13.50–$44.10/mo annual, Frill $25–$349/mo, or UserJot $32–$99/mo annual) against ongoing engineer hours almost always shows that managed hosting removes operational risk while letting product managers launch in minutes.",
+        "If you want to model commercial plans side by side with active self-hosted options, RoadPochard offers a free 10-platform sample Excel workbook (which includes 6 sample OSS rows) and a $12 one-time full 5-sheet workbook covering all 29 verified commercial platforms and all 17 active self-hosted repositories, plus an editable Calculator tab and a weighted Procurement Rubric."
+      ],
+      "bullets": [
+        "Choose Fider, ClearFlask, or LogChimp if dedicated public voting is mandatory and you already have ops coverage for backups, SMTP, and upgrades.",
+        "Check commercial EE boundaries early if your security team mandates SAML SSO, audit logs, or multi-tenant isolation.",
+        "Re-verify GitHub push dates before deployment so you never build a roadmap workflow on an archived project like Astuto."
+      ]
+    }
+  ]
+}
