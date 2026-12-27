@@ -83,12 +83,16 @@
         {
           "pattern": "roadpochard.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "roadpochard-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "d1_databases": [
         {
           "binding": "DB",
-      "database_name": "road-pochard-dir-db",
+          "database_name": "road-pochard-dir-db",
           "database_id": "c5dce547-2af1-4bd7-8d1b-e0afdf87a3ba",
           "migrations_dir": "migrations"
         }
